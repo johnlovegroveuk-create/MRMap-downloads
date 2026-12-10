@@ -1,22 +1,22 @@
 {
   "published": true,
   "applicationId": "uk.org.wmrt.mrmap",
-  "versionCode": 19,
-  "versionName": "0.3.16",
+  "versionCode": 20,
+  "versionName": "0.3.17",
   "minSdk": 26,
   "releaseDate": "2026-12-10",
   "notes": [
-    "Live MRMap radio and mobile asset locations, including air support.",
+    "Live MRMap radio and mobile asset locations, including air support and SARLOC/PhoneFind.",
     "Ordnance Survey mapping, satellite imagery and offline map caching.",
     "Personal GPS position sharing with configurable tracking modes.",
     "Grid reference searches, compass and direct-line navigation.",
     "Multi-point measurements, bearings and downloadable OS Terrain 50 elevation data.",
     "Naismith’s rule walking time estimates and optional live navigation timing.",
-    "Map drawing and editing, subject to account permissions.",
+    "Find drawings by name, layer or type; draw and edit where permitted.",
     "Restricted team access, built-in offline instructions and app update checks."
   ],
-  "apkUrl": "https://github.com/johnlovegroveuk-create/MRMap-downloads/releases/download/v0.3.16/MRMap-Android-0.3.16.apk",
-  "sha256": "4689fbbd07e0780d8bad4c862b8e9d19323314c65940fd11a5595f40dc88f75f",
+  "apkUrl": "https://github.com/johnlovegroveuk-create/MRMap-downloads/releases/download/v0.3.17/MRMap-Android-0.3.17.apk",
+  "sha256": "b4134eacd215ab9bd33f9bf0739c687adace367a02139614faa752f0e9a8b8e1",
   "signingCertificateSha256": "8e886c507b1a7267b0669f055496fcbf817bdbbefa894b34e1965648a27d1377",
-  "sizeBytes": 49611731
+  "sizeBytes": 49612171
 }

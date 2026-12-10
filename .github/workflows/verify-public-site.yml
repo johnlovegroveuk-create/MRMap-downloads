@@ -1,0 +1,36 @@
+name: Verify public download website
+
+on:
+  push:
+    branches: [main]
+    paths: ['download.html', 'index.html', 'latest.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check public website against repository files
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, time, urllib.request
+          from pathlib import Path
+          base = 'https://johnlovegroveuk-create.github.io/MRMap-downloads/'
+          for attempt in range(12):
+              try:
+                  for path in ['download.html', 'index.html', 'latest.json']:
+                      req = urllib.request.Request(base + path + '?verify=' + str(time.time_ns()), headers={'Cache-Control': 'no-cache', 'User-Agent': 'MRMap-public-site-verifier'})
+                      with urllib.request.urlopen(req, timeout=10) as res:
+                          actual = res.read()
+                          assert actual == Path(path).read_bytes(), 'Public content differs from repository: ' + path
+                          print('Verified public:', path, hashlib.sha256(actual).hexdigest(), flush=True)
+                  break
+              except Exception as exc:
+                  print('Public verification:', str(exc), flush=True)
+                  if attempt == 11: raise
+                  time.sleep(10)
+          PY

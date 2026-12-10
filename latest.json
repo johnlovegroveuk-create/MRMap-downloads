@@ -1,18 +1,22 @@
 {
   "published": true,
   "applicationId": "uk.org.wmrt.mrmap",
-  "versionCode": 4,
-  "versionName": "0.3.1",
+  "versionCode": 19,
+  "versionName": "0.3.16",
   "minSdk": 26,
-  "releaseDate": "2026-10-25",
+  "releaseDate": "2026-12-10",
   "notes": [
-    "Checks for app updates when opened, with a manual check in Settings.",
-    "Adds a permanent download page link.",
-    "Uses a permanent release signing key for future updates.",
-    "Includes restricted team passwords, automatic air services and the Mountain Rescue app icon."
+    "Live MRMap radio and mobile asset locations, including air support.",
+    "Ordnance Survey mapping, satellite imagery and offline map caching.",
+    "Personal GPS position sharing with configurable tracking modes.",
+    "Grid reference searches, compass and direct-line navigation.",
+    "Multi-point measurements, bearings and downloadable OS Terrain 50 elevation data.",
+    "Naismith’s rule walking time estimates and optional live navigation timing.",
+    "Map drawing and editing, subject to account permissions.",
+    "Restricted team access, built-in offline instructions and app update checks."
   ],
-  "apkUrl": "https://github.com/johnlovegroveuk-create/MRMap-downloads/releases/download/v0.3.1/MRMap-Android-0.3.1.apk",
-  "sha256": "3b41a03baa8fcaec029581d107cdd349de7db67a3081e8899e08ab68acacde1e",
+  "apkUrl": "https://github.com/johnlovegroveuk-create/MRMap-downloads/releases/download/v0.3.16/MRMap-Android-0.3.16.apk",
+  "sha256": "4689fbbd07e0780d8bad4c862b8e9d19323314c65940fd11a5595f40dc88f75f",
   "signingCertificateSha256": "8e886c507b1a7267b0669f055496fcbf817bdbbefa894b34e1965648a27d1377",
-  "sizeBytes": 49590956
+  "sizeBytes": 49611731
 }
